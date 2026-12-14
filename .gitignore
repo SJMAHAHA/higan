@@ -1,0 +1,17 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+*.blend
+*.blend[0-9]*
+*.zip
+*.log
+work/
+render/
+Renders/
+.env
+.env.*
+*.key
+*.pem
+client_secret*.json
+rclone.conf
